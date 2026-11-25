@@ -66,7 +66,7 @@ To be eligible your project must meet these requirements:
 - Non-commercial: The project cannot be used to promote a product or service; it has to provide something of value to the community at no cost. Applications for non-commercial projects backed by commercial entities will be reviewed on a case-by-base basis.
 
 
-You can also use the code or the [public docker image](https://hub.docker.com/r/algolia/npm-search) to run your own (as of September 2021 it will create ~3M records x4).
+You can also use the code to run your own (as of September 2021 it will create ~3M records x4).
 
 ### Schema
 

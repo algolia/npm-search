@@ -78,7 +78,7 @@ gcloud beta compute \
   --no-shielded-secure-boot \
   --shielded-vtpm \
   --shielded-integrity-monitoring \
-  --container-image=docker.io/algolia/npm-search:PUT_VERSION \
+  --container-image=ghcr.io/algolia/npm-search:PUT_VERSION \
   --container-restart-policy=always \
   --container-command=node \
   --container-arg=--async-stack-traces \
@@ -89,3 +89,6 @@ gcloud beta compute \
   --labels=container-vm=cos-stable-89-16108-470-1 \
   --reservation-affinity=any
 ```
+
+> Note: the `ghcr.io` package is private, so the VM needs a pull credential
+> (`read:packages`) before it can start the container.
